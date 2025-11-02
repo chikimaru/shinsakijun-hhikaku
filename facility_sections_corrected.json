@@ -1,0 +1,86 @@
+{
+  "高松市": [
+    {
+      "name": "製造所",
+      "start_page": 209,
+      "end_page": 230
+    },
+    {
+      "name": "屋内貯蔵所",
+      "start_page": 231,
+      "end_page": 240
+    },
+    {
+      "name": "屋外タンク貯蔵所",
+      "start_page": 241,
+      "end_page": 268
+    },
+    {
+      "name": "屋内タンク貯蔵所",
+      "start_page": 269,
+      "end_page": 269
+    },
+    {
+      "name": "地下タンク貯蔵所",
+      "start_page": 270,
+      "end_page": 289
+    },
+    {
+      "name": "簡易タンク貯蔵所",
+      "start_page": 290,
+      "end_page": 290
+    },
+    {
+      "name": "移動タンク貯蔵所",
+      "start_page": 291,
+      "end_page": 301
+    },
+    {
+      "name": "屋外貯蔵所",
+      "start_page": 302,
+      "end_page": 306
+    }
+  ],
+  "四日市市": [
+    {
+      "name": "製造所",
+      "start_page": 126,
+      "end_page": 136
+    },
+    {
+      "name": "屋内貯蔵所",
+      "start_page": 137,
+      "end_page": 144
+    },
+    {
+      "name": "屋外タンク貯蔵所",
+      "start_page": 145,
+      "end_page": 192
+    },
+    {
+      "name": "屋内タンク貯蔵所",
+      "start_page": 193,
+      "end_page": 195
+    },
+    {
+      "name": "地下タンク貯蔵所",
+      "start_page": 196,
+      "end_page": 213
+    },
+    {
+      "name": "簡易タンク貯蔵所",
+      "start_page": 215,
+      "end_page": 216
+    },
+    {
+      "name": "移動タンク貯蔵所",
+      "start_page": 217,
+      "end_page": 226
+    },
+    {
+      "name": "屋外貯蔵所",
+      "start_page": 227,
+      "end_page": 229
+    }
+  ]
+}
